@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Business Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header></header>
+        <div class="container">
+            <h1 class="logo">Jasa Buang Puing</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="profil/profil.html">Profils</a></li>
+                    <li><a href="#layanan">Services</a></li>
+                    <li><a href="#kontak">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>Welcome to Our Business</h2>
+            <p>Discover our amazing portfolio in the gallery below.</p>
+            <a href="#gallery" class="btn">View Gallery</a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2>Our Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="foto/gambar1.jpg" alt="Foto Buang Puing 1" class="gallery-image">             
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/gambar2.jpg" alt="Foto Buang Puing 2" class="gallery-image"> 
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/gambar3.jpg" alt="Foto Buang Puing 3" class="gallery-image"> 
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/gambar4.jpg" alt="Foto Buang Puing 4" class="gallery-image"> 
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/gambar5.jpg" alt="Foto Buang Puing 5" class="gallery-image"> 
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/gambar6.jpg" alt="Foto Buang Puing 6" class="gallery-image"> 
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal for Enlarged Image -->
+        <div id="imageModal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div id="caption"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Feel free to reach out for any inquiries.</p>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 My Business. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
